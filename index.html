@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KX Animal Sanctuary</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Use a friendly, rounded Google Font to match the soft colour palette -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation bar -->
+    <header class="navbar">
+      <div class="logo">KX Animal Sanctuary</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#animals">Animals</a></li>
+          <li><a href="#involved">Get Involved</a></li>
+          <li><a href="#donate">Donate</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero section -->
+    <section id="home" class="hero">
+      <div class="hero-overlay">
+        <h1>Welcome to KX Animal Sanctuary</h1>
+        <p>Providing love and care for every paw.</p>
+        <div class="hero-buttons">
+          <a class="btn" href="#about">Learn More</a>
+          <a class="btn primary" href="#donate">Donate Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About section -->
+    <section id="about" class="section about">
+      <h2>About Us</h2>
+      <p>
+        KX Animal Sanctuary is a non‑profit organisation based in Houston, Texas.
+        Our mission is to rescue, rehabilitate and rehome animals in need. We
+        believe that every animal deserves kindness, compassion and a forever
+        home. From dogs and cats to rabbits and farm animals, we provide
+        sanctuary, veterinary care and lots of love to every creature who finds
+        their way to us.
+      </p>
+      <p>
+        Founded by a passionate group of animal lovers, we operate solely on
+        donations and volunteer support. Join us in making a difference –
+        together we can give animals a second chance at life.
+      </p>
+    </section>
+
+    <!-- Animals section -->
+    <section id="animals" class="section animals">
+      <h2>Meet Our Residents</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="icon">🐱</div>
+          <h3>Kiki the Cat</h3>
+          <p>
+            Kiki came to us as a stray kitten and has blossomed into a playful
+            young cat. She loves chin scratches and would be a wonderful
+            companion.
+          </p>
+        </div>
+        <div class="card">
+          <div class="icon">🐶</div>
+          <h3>Max the Dog</h3>
+          <p>
+            Max is a gentle giant rescued from an overcrowded shelter. He enjoys
+            long walks and adores people of all ages. Max is waiting patiently
+            for his forever family.
+          </p>
+        </div>
+        <div class="card">
+          <div class="icon">🐰</div>
+          <h3>Bella the Bunny</h3>
+          <p>
+            Bella is a sweet bunny who was surrendered when her owner could no
+            longer care for her. She’s curious, loves fresh veggies and would
+            thrive in a calm home.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get Involved section -->
+    <section id="involved" class="section involved">
+      <h2>Get Involved</h2>
+      <p>
+        There are many ways you can support our sanctuary. Whether you have
+        time, resources or expertise to share, we welcome your contribution.
+      </p>
+      <ul class="involved-list">
+        <li>
+          <strong>Volunteer:</strong> help with daily animal care, adoption events
+          or fundraising.
+        </li>
+        <li>
+          <strong>Foster:</strong> open your home temporarily and give an animal
+          the comfort of a home while they wait for adoption.
+        </li>
+        <li>
+          <strong>Donate Supplies:</strong> food, blankets, toys and cleaning
+          supplies are always needed and appreciated.
+        </li>
+      </ul>
+    </section>
+
+    <!-- Donate section -->
+    <section id="donate" class="section donate">
+      <h2>Make a Donation</h2>
+      <p>
+        Your generosity enables us to provide veterinary care, nutritious food
+        and loving attention to the animals in our sanctuary. Every donation,
+        large or small, makes a difference.
+      </p>
+      <div class="donate-button-wrapper">
+        <a class="btn primary large" href="#">Donate Securely</a>
+      </div>
+      <p class="donation-note">
+        We are a registered 501(c)(3) non‑profit; all donations are tax
+        deductible to the extent allowed by law.
+      </p>
+    </section>
+
+    <!-- Contact section -->
+    <section id="contact" class="section contact">
+      <h2>Contact Us</h2>
+      <p>
+        Have questions, want to adopt or interested in volunteering? Reach out
+        and we’ll be happy to help!
+      </p>
+      <div class="contact-details">
+        <p><strong>Address:</strong> 1234 Paw Print Lane, Houston, TX 77002</p>
+        <p><strong>Email:</strong> info@kxanimalsanctuary.org</p>
+        <p><strong>Phone:</strong> (713) 555‑PAWS</p>
+      </div>
+      <form class="contact-form" action="#" method="post">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" placeholder="Your Message" rows="4" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <p>&copy; <span id="year"></span> KX Animal Sanctuary. All rights reserved.</p>
+    </footer>
+
+    <script>
+      // Update the footer year dynamically
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
